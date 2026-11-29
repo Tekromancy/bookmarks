@@ -1,6 +1,6 @@
 ---
 title: Developer Tools
-order: 3
+order: 4
 ---
 
 - [Astro](https://astro.build/) — The static site framework powering Glyphrig `#web` `#ssg` <!-- glyphrig: added=2026-11-23 by=joshuacox -->

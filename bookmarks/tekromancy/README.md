@@ -1,6 +1,6 @@
 ---
 title: Tekromancy
-order: 2
+order: 3
 ---
 
 - [Tekromancy | Tekromancy, Infrastructure & Code](https://tekromancy.com/) <!-- glyphrig: added=2026-11-22 by=joshuacox -->

@@ -20,3 +20,7 @@ order: 0
 - [slavakurilyak/awesome-ai-agents: Awesome list of 300+ agentic AI resources](https://github.com/slavakurilyak/awesome-ai-agents) <!-- glyphrig: added=2026-11-23 by=joshuacox -->
 - [multica-ai/multica: Make humans and AI agents work as one team — open-source and self-hostable.](https://github.com/multica-ai/multica/tree/main) <!-- glyphrig: added=2026-11-23 by=joshuacox -->
 - [paperclipai/paperclip: The open-source app everyone uses to manage agents at work](https://github.com/paperclipai/paperclip) <!-- glyphrig: added=2026-11-23 by=joshuacox -->
+- [cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings](https://github.com/cloudflare/security-audit-skill) <!-- glyphrig: added=2026-11-28 by=joshuacox -->
+- [Build extensions with coding agents | Extensions and AI | Chrome for Developers](https://developer.chrome.com/docs/extensions/ai/build-with-ai#modern_web_guidance) <!-- glyphrig: added=2026-11-28 by=joshuacox -->
+- [CrewsAIdarr/CrewsAIdarr: CrewsAIdarr](https://github.com/CrewsAIdarr/CrewsAIdarr) <!-- glyphrig: added=2026-11-28 by=joshuacox -->
+- [multica-ai/multica: Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.](https://github.com/multica-ai/multica/tree/main) <!-- glyphrig: added=2026-11-28 by=joshuacox -->

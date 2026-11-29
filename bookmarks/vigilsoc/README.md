@@ -1,6 +1,6 @@
 ---
 title: VigilSOC
-order: 7
+order: 8
 ---
 
 - [Vigil-SOC/vigil: Open-source agentic AI SOC: specialized LLM agents and WORKFLOW.md playbooks for triage, investigation, threat hunting, and human-approved response, connected to your stack over MCP. Apache 2.0, local-first, runs against your own LLM.](https://github.com/Vigil-SOC/vigil) <!-- glyphrig: added=2026-11-23 by=joshuacox -->
