@@ -1,6 +1,6 @@
 ---
 title: Skills
-order: 5
+order: 6
 ---
 
 - [Build extensions with coding agents | Extensions and AI | Chrome for Developers](https://developer.chrome.com/docs/extensions/ai/build-with-ai#modern_web_guidance) <!-- glyphrig: added=2026-11-29 by=joshuacox -->
